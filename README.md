@@ -31,7 +31,7 @@ Sitzung | Datum | Thema
 55   | 27.11.26   | "Gute System Prompts" [[PDF]](cop/slides/261127-55-CoP_KIPerWeb.pdf)   
 56   | 11.12.26   | "KI in der Spieleentwicklung" (Gastbeitrag Toke Lichtenberg) [[PDF]](cop/slides/261211-56-CoP_KIPerWeb.pdf)   
 
-<sub><sup>Themensammlung 2026: Mehrkörpersystemesimulation, Transkription, OCR, Prüfen mit KI, gesellschaftliche Folgen, etc.</sup></sub>
+<sub><sup>Themensammlung 2027: Malware in LLM-Modellen & -Systemen, Mathe & Kryptographie, Freehand, Prelude 9b, Processor, Metadaten & RAG, second brain, Mehrkörpersystemesimulation, Transkription, OCR, Prüfen mit KI, gesellschaftliche Folgen, etc.</sup></sub>
 
 #### 2025
 Sitzung | Datum | Thema
