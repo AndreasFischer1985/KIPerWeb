@@ -29,7 +29,7 @@ Sitzung | Datum | Thema
 53   | 30.10.26   | "Wllama - LLM-Inferenz im Webbrowser per WebAssembly" [[PDF]](cop/slides/261030-53-CoP_KIPerWeb.pdf)   
 54   | 13.11.26   | "Processor & Algorithmische Forschungsmethoden" (Gastbeitrag Henry Herkula) [[PDF]](cop/slides/261113-54-CoP_KIPerWeb.pdf)   
 55   | 27.11.26   | "Gute System Prompts" [[PDF]](cop/slides/261127-55-CoP_KIPerWeb.pdf)   
-56   | 11.12.26   | "KI in der Spieleentwicklung" (Gastbeitrag Toke Lichtenberg)
+56   | 11.12.26   | "KI in der Spieleentwicklung" (Gastbeitrag Toke Lichtenberg) [[PDF]](cop/slides/261211-56-CoP_KIPerWeb.pdf)   
 
 <sub><sup>Themensammlung 2026: Mehrkörpersystemesimulation, Transkription, OCR, Prüfen mit KI, gesellschaftliche Folgen, etc.</sup></sub>
 
